@@ -18,7 +18,7 @@ I work across web and mobile, with a soft spot for education tools, admin system
 ## What I build
 
 - Education software: computer-based testing, question banks, assessment flows, and reporting
-- Content-driven platforms: news, calendars, and admin CMS workflows
+- University platforms: content publishing, news, calendars, and admin CMS workflows
 - Practical mobile apps: Kotlin and Jetpack Compose applications for everyday use
 
 ## Tools I reach for
@@ -33,6 +33,8 @@ I work across web and mobile, with a soft spot for education tools, admin system
 | --- | --- | --- |
 | [CBT-MAN](https://github.com/Jedijedai/cbt-man-hz-ganteng) | Open-source computer-based testing platform | TanStack Start · React · Prisma · SQLite |
 | [Tracking Money](https://github.com/Jedijedai/TrackingMoney) | Personal finance tracking app | Kotlin · Jetpack Compose |
+| [UNISM](https://github.com/Jedijedai/unism) | University website and content platform | React · TypeScript · Vite · Hono · MySQL |
+| [UNISM Master Template](https://github.com/Jedijedai/manajemen) | Reusable university unit website baseline | Next.js · React · PHP · MySQL |
 
 ## Now
 
