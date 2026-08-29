@@ -13,10 +13,10 @@
     <rect x="76" y="70" width="68" height="40" rx="15" fill="#F5F3FF" class="line"/>
     <circle cx="96" cy="90" r="5" fill="#312E81">
       <animate attributeName="cy" values="90;90;90;90;90;90" dur="3.6s" repeatCount="indefinite"/>
-      <animate attributeName="ry" values="5;5;1;5;5;5" dur="3.6s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="5;5;1;5;5;5" dur="3.6s" repeatCount="indefinite"/>
     </circle>
     <circle cx="124" cy="90" r="5" fill="#312E81">
-      <animate attributeName="ry" values="5;5;1;5;5;5" dur="3.6s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="5;5;1;5;5;5" dur="3.6s" repeatCount="indefinite"/>
     </circle>
     <path d="M101 99C106 104 114 104 119 99" class="line"/>
     <path d="M62 80C45 76 33 84 28 98" class="line"/>
