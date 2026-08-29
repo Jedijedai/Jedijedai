@@ -1,0 +1,19 @@
+<svg width="560" height="72" viewBox="0 0 560 72" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Build, test, ship</title>
+  <desc id="desc">A minimal animated progress line connecting build, test, and ship.</desc>
+  <style>
+    .label { font: 600 12px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #57606a; letter-spacing: .08em; text-transform: uppercase; }
+    .dot { fill: #0969da; }
+    @media (prefers-color-scheme: dark) { .label { fill: #8b949e; } .dot { fill: #58a6ff; } }
+  </style>
+  <path d="M28 30H532" stroke="#d0d7de" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="28" cy="30" r="6" fill="#24292f"/>
+  <circle cx="280" cy="30" r="6" fill="#24292f"/>
+  <circle cx="532" cy="30" r="6" fill="#24292f"/>
+  <circle class="dot" cx="28" cy="30" r="6">
+    <animate attributeName="cx" values="28;280;532;28" dur="4.8s" repeatCount="indefinite"/>
+  </circle>
+  <text class="label" x="28" y="58" text-anchor="middle">build</text>
+  <text class="label" x="280" y="58" text-anchor="middle">test</text>
+  <text class="label" x="532" y="58" text-anchor="middle">ship</text>
+</svg>
