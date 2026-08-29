@@ -15,6 +15,8 @@ I work across web and mobile, with a soft spot for education tools, admin system
 
 </div>
 
+<img src="./assets/profile-mascot.svg" alt="A small animated pixel companion waving" width="220" align="right" />
+
 ## What I build
 
 - Education software: computer-based testing, question banks, assessment flows, and reporting
