@@ -31,10 +31,10 @@ I work across web and mobile, with a soft spot for education tools, admin system
 
 | Project | Focus | Stack |
 | --- | --- | --- |
-| [CBT-MAN](https://github.com/Jedijedai/cbt-man-hz-ganteng) | Open-source computer-based testing platform | TanStack Start · React · Prisma · SQLite |
-| [Tracking Money](https://github.com/Jedijedai/TrackingMoney) | Personal finance tracking app | Kotlin · Jetpack Compose |
-| [UNISM](https://github.com/Jedijedai/unism) | University website and content platform | React · TypeScript · Vite · Hono · MySQL |
-| [UNISM Master Template](https://github.com/Jedijedai/manajemen) | Reusable university unit website baseline | Next.js · React · PHP · MySQL |
+| Education platform | Open-source computer-based testing platform | TanStack Start · React · Prisma · SQLite |
+| Personal finance app | Simple income and expense tracking | Kotlin · Jetpack Compose |
+| University web platform | Content publishing, news, calendars, and admin workflows | React · TypeScript · Vite · Hono · MySQL |
+| University website template | Reusable baseline for faculty and study-program websites | Next.js · React · PHP · MySQL |
 
 ## Now
 
